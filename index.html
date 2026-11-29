@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071426">
+  <meta name="description" content="RUAH物理與地球科學教學，整合國中與高中物理、地球科學及考試複習資源。">
+  <title>RUAH物理與地球科學教學</title>
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/config.js" defer></script>
+  <script src="assets/app.js" defer></script>
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="RUAH首頁">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span class="brand-name">RUAH 物理與地球科學教學
+          <span class="brand-sub">PHYSICS · EARTH SCIENCE · STEM</span>
+        </span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">☰ 選單</button>
+      <nav class="nav-links" id="mainNav" aria-label="主要導覽">
+        <a href="#courses">教學系統</a><a href="#announcements">消息公告</a>
+        <a href="#resources">相關資訊</a><a href="#about">關於本站</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container">
+      <div class="hero-content">
+        <span class="eyebrow">EXPLORE · UNDERSTAND · DISCOVER</span>
+        <h1 id="hero-title">RUAH<span class="title-highlight">物理與地球科學教學</span></h1>
+        <p>從物理定律到地球系統，從課堂學習到考前複習。整合國中與高中教學資源，讓每一次提問都成為探索科學的起點。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#courses">探索教學系統 ↗</a>
+          <a class="btn btn-secondary" href="#announcements">查看最新公告</a>
+        </div>
+        <div class="hero-meta"><span><strong id="courseCount">8</strong> 個教學入口</span><span><strong>JH + SH</strong> 國中與高中</span><span><strong>STEM</strong> 科學探究</span></div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <section class="section" id="courses" aria-labelledby="courses-title">
+      <div class="section-heading">
+        <div><div class="section-kicker">Learning systems</div><h2 id="courses-title">教學系統入口</h2>
+          <p class="section-description">依學習階段與課程主題選擇教材。課程名稱、分類、排序與網址可透過資料檔維護。</p>
+        </div>
+        <label class="search-box"><span aria-hidden="true">⌕</span><span class="sr-only">搜尋教學系統</span>
+          <input id="courseSearch" type="search" placeholder="搜尋課程名稱…" autocomplete="off">
+        </label>
+      </div>
+      <div class="filter-row" id="courseFilters" role="group" aria-label="教學系統分類"></div>
+      <div class="course-grid" id="courseGrid" aria-live="polite"></div>
+      <p class="empty-state" id="courseEmpty" hidden>找不到符合條件的課程，請更換關鍵字或分類。</p>
+    </section>
+
+    <section class="section" aria-label="公告與相關資訊">
+      <div class="info-grid">
+        <section class="info-panel" id="announcements" aria-labelledby="announcements-title">
+          <div class="panel-heading"><span class="panel-icon">▤</span><div><h3 id="announcements-title">消息公告</h3><p>課程更新、活動通知與重要消息</p></div></div>
+          <div class="announcement-list" id="announcementList"></div>
+        </section>
+        <section class="info-panel" id="resources" aria-labelledby="resources-title">
+          <div class="panel-heading"><span class="panel-icon">↗</span><div><h3 id="resources-title">相關資訊</h3><p>常用平台與科學學習資源</p></div></div>
+          <div class="resource-list" id="resourceList"></div>
+        </section>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="callout"><div><div class="section-kicker">About RUAH</div>
+        <h2 id="about-title">讓科學知識，成為探索世界的工具。</h2>
+        <p>RUAH 物理與地球科學教學入口，集中整理教學章節、複習教材與延伸資源。本站內容持續更新，協助學習者從理解概念出發，進一步觀察、提問與探究。</p>
+      </div><a class="btn btn-secondary" href="#courses">開始探索 ↗</a></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner">
+    <div><div class="footer-brand">RUAH 物理與地球科學教學</div><div class="footer-note">Physics · Earth Science · Science Education</div></div>
+    <nav class="footer-links" aria-label="頁尾導覽"><a href="#courses">教學系統</a><a href="#announcements">消息公告</a><a href="#resources">相關資訊</a><a href="#top">回到頂端 ↑</a></nav>
+    <div class="footer-note">© <span id="year"></span> RUAH</div>
+  </div></footer>
+  <a class="back-to-top" href="#top" aria-label="回到頁面頂端">↑</a>
+</body>
+</html>
