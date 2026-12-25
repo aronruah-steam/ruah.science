@@ -31,3 +31,5 @@ window.RUAH_CONFIG = {
     { title: "中央氣象署地震測報中心", description: "地震資訊與地球科學資料", url: "https://scweb.cwa.gov.tw/", icon: "☁", category: "地球科學" }
   ]
 };
+
+window.ARON_API_URL = 'https://script.google.com/macros/s/AKfycbx0pmXxFKBcPbp2aDqp1LJkcmL0XxFbebTwV0THqzm7FJztRDv8z-1dGgaqG1FSVSu7/exec';
