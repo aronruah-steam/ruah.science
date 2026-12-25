@@ -32,4 +32,3 @@ window.RUAH_CONFIG = {
   ]
 };
 
-window.ARON_API_URL = 'https://script.google.com/macros/s/AKfycbx0pmXxFKBcPbp2aDqp1LJkcmL0XxFbebTwV0THqzm7FJztRDv8z-1dGgaqG1FSVSu7/exec';
