@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>互動網頁</title>
+<!--
+  ARON 學生網站 ── 互動網頁播放器。和 index.html 放在同一個 GitHub 儲存庫。
+  老師發布的互動網頁在這裡執行，和學生網站完全隔離：讀不到登入資料，也不能操作學生網站。
+  這個檔案沒有任何內容，單獨開啟不會執行任何東西。
+-->
+</head>
+<body>
+<p style="font:16px sans-serif;padding:24px">請從學生網站開啟互動網頁。</p>
+<script>
+'use strict';
+// 只在隔離的框架（沒有網站身分）裡運作，避免別的網頁借用這個網址執行程式。
+if (window.origin === 'null' && window.parent !== window) {
+  window.addEventListener('message', function receive(e) {
+    if (e.source !== window.parent || !e.data || typeof e.data.aronPage !== 'string') return;
+    window.removeEventListener('message', receive);
+    document.open();
+    document.write(e.data.aronPage);
+    document.close();
+  });
+  window.parent.postMessage('aron-player-ready', '*');
+}
+</script>
+</body>
+</html>
